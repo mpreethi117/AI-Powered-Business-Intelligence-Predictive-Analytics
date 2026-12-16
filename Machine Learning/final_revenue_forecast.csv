@@ -1,0 +1,4 @@
+Month,Predicted_Revenue,Forecast_Method
+2012-01,689811.61,Seasonal Naive
+2012-02,522545.55999999994,Seasonal Naive
+2012-03,716215.2600000001,Seasonal Naive
